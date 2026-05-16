@@ -20,7 +20,7 @@ export function Footer() {
               <Github className="w-5 h-5" />
             </a>
             <a 
-              href="https://www.linkedin.com/in/luis-fabian-rocha-chacaltana-462359244/" 
+              href="https://www.linkedin.com/in/lrocha9780/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-2 rounded-full hover:bg-secondary transition-colors"
@@ -36,10 +36,7 @@ export function Footer() {
               <Mail className="w-5 h-5" />
             </a>
           </div>
-          
-          <div className="text-center text-muted-foreground">
-            <p>© {currentYear} Luis Rocha. {t("footer.rights")}</p>
-          </div>
+        
         </div>
       </div>
     </footer>

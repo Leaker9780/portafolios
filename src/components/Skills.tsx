@@ -9,22 +9,22 @@ export function Skills() {
     {
       titleKey: "skills.frontend",
       icon: Layout,
-      skills: ["React", "TypeScript", "Tailwind CSS", "Android Studio"]
+      skills: ["React", "Vite", "Android Studio", "HTML", "CSS"]
     },
     {
       titleKey: "skills.backend",
       icon: Server,
-      skills: ["Node.js", "Python", "Java", "Kotlin"]
+      skills: ["Node.js", "Python", "Java", "Kotlin", "JavaScript"]
     },
     {
       titleKey: "skills.database",
       icon: Database,
-      skills: ["MongoDB", "MySQL", "SQL", "Firebase"]
+      skills: ["XSQL (XML + SQL)", "MySQL", "SQL", "Firebase"]
     },
     {
       titleKey: "skills.tools",
       icon: Code2,
-      skills: ["Git"]
+      skills: ["Bitbucket", "GitHub", "Firebase Hosting", "EmailJS", "Three.js"]
     }
   ];
   return (
