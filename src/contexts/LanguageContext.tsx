@@ -21,7 +21,7 @@ const translations = {
     
     // Hero
     "hero.greeting": "Hola, soy Luis Rocha",
-    "hero.title": "Desarrollador y estudiante de 10mo ciclo de la carrera de Ingeniería de Sistemas",
+    "hero.title": "Desarrollador y Bachiller en Ingeniería de Sistemas",
     "hero.description": "Desarrollador con experiencia en React, Firebase, JavaScript, y SQL. Enfocado en construir soluciones escalables, seguras y centradas en la experiencia del usuario.",
     "hero.viewProjects": "Ver Proyectos",
     "hero.contact": "Contactar",
@@ -80,7 +80,7 @@ const translations = {
     
     // Hero
     "hero.greeting": "Hi, I'm Luis Rocha",
-    "hero.title": "10th Cycle Systems Engineering Student Developer",
+    "hero.title": "Developer & Bachelor of Systems Engineering",
     "hero.description": "Developer with experience in React, Firebase, JavaScript, and SQL. Focused on building scalable, secure solutions centered on the user experience.",
     "hero.viewProjects": "View Projects",
     "hero.contact": "Contact",
